@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+numpy
+pillow
+opencv-python
+scikit-learn
+pandas
+python-dotenv
+rich
+requests
+aiofiles

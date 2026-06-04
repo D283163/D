@@ -1,0 +1,47 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Environment
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Runtime data
+data/
+uploads/
+logs/
+
+# Model weights
+weights/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.safetensors
+*.bin
+
+# YOLO outputs
+runs/
+
+# Frontend
+node_modules/
+.next/
+dist/
+build/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Cache
+.cache/
+huggingface/

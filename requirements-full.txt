@@ -1,0 +1,28 @@
+# Base
+-r requirements.txt
+
+# Vector DB
+qdrant-client>=1.10.0
+
+# Embedding / multimodal
+torch
+torchvision
+transformers>=4.57.0
+accelerate
+sentence-transformers
+qwen-vl-utils
+
+# Vision
+ultralytics
+paddleocr
+paddlepaddle
+PyMuPDF
+pdfplumber
+python-docx
+python-pptx
+
+# SAM official repo
+git+https://github.com/facebookresearch/segment-anything.git
+
+# Optional UI / utils
+matplotlib
